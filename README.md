@@ -1,4 +1,4 @@
-# Web-dev-assignment-2
+# Web-dev-assignment-2 (Lab-2)
 Personal Portfolio Website (CSS Core)
 # Web Development– Lab Assignment 2 Name: Aanya Bhardwaj Course: B.Tech CSE (Core)
 
